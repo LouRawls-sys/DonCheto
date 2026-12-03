@@ -1,0 +1,16 @@
+Matriz de pagos y seis criterios: OK
+A1 | 4000.00 | 4000.00 | 4000.00
+A2 | 3000.00 | 5000.00 | 5000.00
+A3 | 2000.00 | 4000.00 | 6000.00
+Maximin: [A1] valores={A1=4000.00, A2=3000.00, A3=2000.00}
+Maximax: [A3] valores={A1=4000.00, A2=5000.00, A3=6000.00}
+Laplace: [A2] valores={A1=4000.00000000, A2=4333.33333333, A3=4000.00000000}
+Hurwicz (alfa=0.6): [A3] valores={A1=4000.000, A2=4200.000, A3=4400.000}
+Savage: [A2] valores={A1=2000.00, A2=1000.00, A3=2000.00}
+VME: [A2] valores={A1=4000.00000000, A2=4340.00000000, A3=4000.00000000}
+Demanda cero, pronóstico cero, costos, precios, probabilidades y alfa: OK
+Empates: OK
+Valores monetarios decimales: OK
+Terciles, medianas, probabilidades y muestra insuficiente: OK
+
+Todas las pruebas matemáticas independientes finalizaron correctamente.
